@@ -1,0 +1,7 @@
+1 agencias.csv (raíz)
+2 excepciones/MisionExistenteException.java
+3 entidades: Agencia, TipoDispositivo, MisionEspecial, MisionTripulada, MisionNoTripulada
+4 persistencia: CargadorAgencias, GestorMisiones
+5 controlador: ControladorMisiones, vista_misiones.fxml, MainApp
+En NetBeans crear proyecto Java con JavaFX configurado, copiar src y agencias.csv en la raíz del proyecto. Ejecutar controlador.MainApp. Con JavaFX SDK externo configurar VM options: --module-path RUTA_AL_SDK/lib --add-modules javafx.controls,javafx.fxml
+Presupuesto expresado en millones USD (100 = 100 millones). Los archivos bin y txt se crean al usar la aplicación. CSV simple sin comas internas entrecomilladas. Reemplazar CSV por el oficial de la cátedra si corresponde.
